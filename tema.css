@@ -4,8 +4,24 @@ h1 {
 h2 {
     color: green;
 }
-p;
-h1
-{
+p {
     color: red;
 }
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+}
+ol,
+ul,
+p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    color: purple;
+}
+img {
+    width: 400px;
+    border-width: 5px;
+    border-color: red;
+}
+
+
