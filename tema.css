@@ -16,3 +16,9 @@ ul {
 ol {
     color:orange
 }
+ul,
+ol,
+p,
+h2 {
+    font-size: 20px;
+}
