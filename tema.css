@@ -22,6 +22,24 @@ img {
     width: 400px;
     border-width: 5px;
     border-color: red;
+    border-style: solid;
 }
-
+.fay-fr-fr {
+    border-radius: 50%;
+    border-width: 10px;
+    border-color: blue;
+    border-style: dashed;
+}
+.mout-fv-fv {
+    border-radius: 20%;
+    border-width: 10px;
+    border-color: green;
+    border-style: dotted;
+}
+.depor-depor-depor {
+    border-radius: 0%;
+    border-width: 10px;
+    border-color: orange;
+    border-style: double;
+}
 
